@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a 2nd-year Computer Science & Engineering student learning Java, Python, and Web Development.">
+  <title>Portfolio | CSE Student &amp; Developer</title>
+
+  <!-- Google Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Developer icons (Java, Python, JS, HTML5, CSS3, Git, VS Code) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Favicon (added in Step 4) -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Stylesheet (created in Step 2 & 3) -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JavaScript with defer so it runs after HTML is parsed (created in Step 5) -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Accessibility: lets keyboard users jump straight to main content -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Back to home">
+        <span class="brand-bracket">&lt;</span>dev<span class="brand-accent">.</span>portfolio<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="nav-menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME (HERO) ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            2nd-Year CSE Student &bull; Open to Learning &amp; Collabs
+          </p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Shubham Funde</span>.
+            <br>
+            Building logic in <span class="text-accent">Java</span>, <span class="text-accent">Python</span> &amp; the Web.
+          </h1>
+          <p class="hero-subtitle">
+            Computer Science undergraduate passionate about clean code, problem-solving,
+            and turning ideas into fast, modern software.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Cyberpunk terminal-style profile card -->
+        <aside class="hero-terminal" aria-label="Developer profile summary">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">student_profile.json</span>
+          </div>
+          <pre class="terminal-body"><code>{
+  <span class="code-key">"role"</span>: <span class="code-str">"2nd-Year CSE Student"</span>,
+  <span class="code-key">"learning"</span>: [<span class="code-str">"Java"</span>, <span class="code-str">"Python"</span>, <span class="code-str">"Web Dev"</span>],
+  <span class="code-key">"focus"</span>: <span class="code-str">"DSA &amp; Frontend Foundations"</span>,
+  <span class="code-key">"openTo"</span>: <span class="code-str">"Hackathons &amp; Projects"</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME ==================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">01 // WHO I AM</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text" data-reveal>
+            <p>
+              I'm a second-year Computer Science &amp; Engineering (CSE) student exploring how
+              software works from the ground up. Right now, I spend most of my time strengthening
+              my programming fundamentals in <strong>Java</strong> and <strong>Python</strong> while
+              learning how to craft responsive interfaces with <strong>HTML, CSS, and JavaScript</strong>.
+            </p>
+            <p>
+              I enjoy breaking down complex problems into small, logical steps—whether that's
+              practicing Data Structures &amp; Algorithms, automating everyday tasks with Python,
+              or designing clean web layouts.
+            </p>
+          </div>
+
+          <div class="about-highlights" data-reveal>
+            <article class="highlight-card">
+              <span class="highlight-label">Education</span>
+              <h3>B.Tech / B.E. in CSE</h3>
+              <p>Second Year &bull; Core CS &amp; Programming</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-label">Core Stack</span>
+              <h3>Java &amp; Python</h3>
+              <p>OOP, problem-solving, and scripting</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-label">Currently Building</span>
+              <h3>Frontend Foundations</h3>
+              <p>Semantic HTML, modern CSS, &amp; vanilla JS</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS ==================== -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">02 // TECH STACK</p>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+          <p class="section-subtitle">Technologies I am actively learning and building with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <h3 class="skill-card-title">Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">
+                <i class="devicon-java-plain" aria-hidden="true"></i>
+                <span>Java (OOP &amp; Basics)</span>
+              </li>
+              <li class="skill-tag">
+                <i class="devicon-python-plain" aria-hidden="true"></i>
+                <span>Python (Scripting &amp; Logic)</span>
+              </li>
+              <li class="skill-tag">
+                <i class="devicon-javascript-plain" aria-hidden="true"></i>
+                <span>JavaScript (ES6+ Basics)</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <h3 class="skill-card-title">Web Development</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">
+                <i class="devicon-html5-plain" aria-hidden="true"></i>
+                <span>HTML5 (Semantic Markup)</span>
+              </li>
+              <li class="skill-tag">
+                <i class="devicon-css3-plain" aria-hidden="true"></i>
+                <span>CSS3 (Flexbox &amp; Grid)</span>
+              </li>
+              <li class="skill-tag">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="14" height="10" rx="2"></rect>
+                  <rect x="16" y="8" width="6" height="12" rx="1.5"></rect>
+                  <path d="M6 18h6"></path>
+                </svg>
+                <span>Responsive Design</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <h3 class="skill-card-title">Tools &amp; CS Core</h3>
+            <ul class="skill-list">
+              <li class="skill-tag">
+                <i class="devicon-git-plain" aria-hidden="true"></i>
+                <span>Git &amp; GitHub</span>
+              </li>
+              <li class="skill-tag">
+                <i class="devicon-vscode-plain" aria-hidden="true"></i>
+                <span>VS Code</span>
+              </li>
+              <li class="skill-tag">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="5" r="2.5"></circle>
+                  <circle cx="6" cy="18" r="2.5"></circle>
+                  <circle cx="18" cy="18" r="2.5"></circle>
+                  <path d="M10.8 7.2 7.2 15.8M13.2 7.2l3.6 8.6"></path>
+                </svg>
+                <span>Data Structures (Learning)</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJECTS ==================== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">03 // WORK</p>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">A few starter builds showcasing my progress across Java, Python, and the web.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-reveal>
+            <div class="project-meta">
+              <span class="project-index">01</span>
+              <span class="project-category">Java &bull; OOP</span>
+            </div>
+            <h3 class="project-title">Student Management CLI</h3>
+            <p class="project-desc">
+              A console-based record system built in Java using Object-Oriented Programming
+              principles, ArrayLists, and file handling to add, search, and update student grades.
+            </p>
+            <ul class="project-tech">
+              <li>Java</li>
+              <li>OOP</li>
+              <li>File I/O</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-meta">
+              <span class="project-index">02</span>
+              <span class="project-category">Python &bull; Utility</span>
+            </div>
+            <h3 class="project-title">Smart Expense Tracker</h3>
+            <p class="project-desc">
+              A Python CLI utility that logs daily spending into CSV files, categorizes expenses,
+              and prints monthly summaries to help students manage budgets.
+            </p>
+            <ul class="project-tech">
+              <li>Python</li>
+              <li>CSV</li>
+              <li>CLI</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-meta">
+              <span class="project-index">03</span>
+              <span class="project-category">Web &bull; Frontend</span>
+            </div>
+            <h3 class="project-title">Cyberpunk Developer Portfolio</h3>
+            <p class="project-desc">
+              This responsive personal portfolio website crafted from scratch without frameworks,
+              featuring a dark violet theme, semantic HTML5, and vanilla JavaScript interactivity.
+            </p>
+            <ul class="project-tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="#top" class="project-link">Live Site &rarr;</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT ==================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">04 // CONNECT</p>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Want to collaborate on a project, hackathon, or study group? Send a message.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <h3>Let's build something cool.</h3>
+            <p>
+              I'm always excited to connect with fellow students, mentors, and developers.
+              Feel free to reach out via the form or through my links below.
+            </p>
+            <ul class="social-links">
+              <li>
+                <a href="mailto:youremail@example.com" class="social-link">
+                  <span class="social-label">Email</span>
+                  <span class="social-value">shubhamfunde67@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-label">GitHub</span>
+                  <span class="social-value">github.com/FundeShubham</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-label">LinkedIn</span>
+                  <span class="social-value">linkedin.com/in/ShubhamFunde</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate data-reveal>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Your Name. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
